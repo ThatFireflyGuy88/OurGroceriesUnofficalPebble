@@ -1,0 +1,42 @@
+{
+    "author": "Based on Groceries by giulio.malventi@gmail.com",
+    "dependencies": {
+        "@rebble/clay": "1.1.0"
+    },
+    "keywords": [],
+    "name": "groceries-pt2",
+    "pebble": {
+        "capabilities": [
+            "configurable"
+        ],
+        "displayName": "Groceries",
+        "enableMultiJS": true,
+        "manifestVersion": 2,
+        "messageKeys": [
+            "CMD",
+            "INDEX",
+            "COUNT",
+            "TEXT",
+            "DONE",
+            "Email",
+            "Password"
+        ],
+        "projectType": "native",
+        "resources": {
+            "media": []
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "emery"
+        ],
+        "usesPermissions": [
+            "Internet",
+            "Timeline"
+        ],
+        "uuid": "9b7c2f4e-3a51-4d8e-9c0b-6f1a2e5d7c43",
+        "watchapp": {
+            "watchface": false
+        }
+    },
+    "version": "2.0.0"
+}
